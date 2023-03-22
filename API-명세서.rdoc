@@ -20,6 +20,8 @@ Request
 Response
 
 ```
+<span style="color:red">This text will be red</span>
+
 SUCCESS { "code" : 200, "message" : "Success" }
 ```
 ```
