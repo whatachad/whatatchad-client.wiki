@@ -19,11 +19,13 @@ Request
 ```
 Response
 
-```
+```response
 SUCCESS { "code" : 200, "message" : "Success" }
 ```
-```
+```js
 $${\color{red}Red}$$	
+<code> <i>This text will be italic</i> <b>this text will be bold</b> </code>
+
 
 FAIL { "code" : 500, "message" : "Fail" }
 ```
